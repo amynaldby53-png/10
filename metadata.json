@@ -1,0 +1,6 @@
+{
+  "name": "أمين الدبعي",
+  "description": "متجر أمين الدبعي الفاخر للتسوق الإلكتروني - AMEEN ALDABAI للعطور والساعات والإلكترونيات والأجهزة المنزلية ومستحضرات التجميل",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
