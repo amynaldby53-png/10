@@ -56,10 +56,21 @@ jobs:
 
       - name: Verify Project Files
         run: |
+          echo "Current directory:"
+          pwd
+
+          echo "Repository files:"
+          ls -la
+
+          echo "Searching for Gradle files:"
+          find . -maxdepth 4 -name "build.gradle.kts" -print
+
+          echo "Checking required files:"
           test -f app/build.gradle.kts
           test -f build.gradle.kts
           test -f debug.keystore
           test -f app/google-services.json
+
           echo "Project files verified"
 
       - name: Build APK
